@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="myPrimaryColor">#1E88E5</color>
+    <color name="OnPrimary">#27F53F</color>
+    <color name="PrimaryContainer">#2776F5</color>
+
+</resources>

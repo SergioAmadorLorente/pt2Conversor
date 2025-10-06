@@ -1,0 +1,142 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/ingreseNumero"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:hint="Ingrese número"
+        android:inputType="number"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="48dp"/>
+
+    <TextView
+        android:id="@+id/textViewLabelCantidad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cantidad"
+        app:layout_constraintTop_toTopOf="@id/ingreseNumero"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="20dp"/>
+
+
+
+    <RadioGroup
+        android:id="@+id/radioGroupUnidades"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/ingreseNumero"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp">
+
+        <RadioButton
+            android:id="@+id/radioButtonKilogram"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Kilogram (Kg)"
+            app:layout_constraintTop_toBottomOf="@id/ingreseNumero"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="16dp"/>
+
+
+
+        <RadioButton
+            android:id="@+id/radioButtonLliura"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lliura (lb)" />
+
+        <RadioButton
+            android:id="@+id/radioButtonUnca"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Unça (oz)" />
+
+        <RadioButton
+            android:id="@+id/radioButtonStone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stone (st)" />
+
+    </RadioGroup>
+
+    <RadioGroup
+        android:id="@+id/radioGroupUnidades2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/radioGroupUnidades"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp">
+
+        <RadioButton
+            android:id="@+id/radioButtonKilogram2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Kilogram (Kg)" />
+
+        <RadioButton
+            android:id="@+id/radioButtonLliura2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lliura (lb)" />
+
+        <RadioButton
+            android:id="@+id/radioButtonUnca2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Unca (oz)" />
+
+        <RadioButton
+            android:id="@+id/radioButtonStone2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stone (st)" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnConvertir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Convertir"
+        app:layout_constraintTop_toBottomOf="@id/radioGroupUnidades2"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp"/>
+
+    <TextView
+        android:id="@+id/LabelResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resultado"
+        app:layout_constraintTop_toBottomOf="@id/btnConvertir"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/textViewRespuesta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        app:layout_constraintTop_toBottomOf="@id/LabelResultado"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/buttonAtras"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Atras"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/LabelResultado" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
